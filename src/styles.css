@@ -1,0 +1,35 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	background-color: rebeccapurple;
+	color: white;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	min-height: 100vh;
+	gap: 1rem;
+}
+
+button {
+	cursor: pointer;
+	padding: 0.5rem 1rem;
+	background: white;
+	border: none;
+	margin-inline: 0.5rem;
+	border-radius: 4px;
+}
+ul {
+	list-style-type: none;
+}
+#content {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
